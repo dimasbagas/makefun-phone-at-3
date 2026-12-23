@@ -8,6 +8,8 @@ LINE = (
 
 
 def main() -> None:
+    # Bounty rule: one English line, at most 140 characters.
+    assert len(LINE) <= 140, len(LINE)
     print(LINE)
 
 
